@@ -1,0 +1,15 @@
+.git
+.github
+.gitattributes
+.env
+.env.*
+!.env.example
+bootstrap/cache/packages.php
+bootstrap/cache/services.php
+node_modules
+vendor
+storage/logs/*.log
+.vercel
+.vscode
+.idea
+tests
