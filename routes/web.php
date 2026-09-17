@@ -30,15 +30,3 @@ Route::get('/request-service', [ServiceRequestController::class, 'create'])->nam
 Route::post('/request-service', [ServiceRequestController::class, 'store'])->middleware('throttle:5,10')->name('service-request.store');
 
 Route::get('/thank-you', [PageController::class, 'thankYou'])->name('thank-you');
-
-// TEMP: one-time DB provisioning (remove after Neon is seeded)
-Route::get('/__setup/{token}', function (string $token) {
-    if (! env('SETUP_TOKEN') || ! hash_equals((string) env('SETUP_TOKEN'), $token)) {
-        abort(403);
-    }
-
-    \Illuminate\Support\Facades\Artisan::call('migrate', ['--force' => true]);
-    \Illuminate\Support\Facades\Artisan::call('db:seed', ['--force' => true]);
-
-    return '<pre>'.e(\Illuminate\Support\Facades\Artisan::output()).'</pre>';
-})->withoutMiddleware(\Illuminate\Session\Middleware\StartSession::class)->where('token', '[A-Za-z0-9]+');
