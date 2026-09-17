@@ -8,5 +8,8 @@ database/database.sqlite
 node_modules
 tests
 storage/logs/*.log
+bootstrap/cache/packages.php
+bootstrap/cache/services.php
 .vscode
 .idea
+vendor

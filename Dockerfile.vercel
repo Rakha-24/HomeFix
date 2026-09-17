@@ -17,9 +17,6 @@ RUN composer install \
     --optimize-autoloader \
     --prefer-dist
 
-FROM base AS runtime
-
-COPY --from=dependencies --chown=www-data:www-data /app/vendor /app/vendor
 COPY . .
 RUN mkdir -p \
         storage/framework/cache \
@@ -27,11 +24,13 @@ RUN mkdir -p \
         storage/framework/views \
         storage/logs \
         bootstrap/cache \
-    && chown -R www-data:www-data storage bootstrap/cache \
     && composer dump-autoload --no-dev --classmap-authoritative \
     && php artisan event:cache \
     && php artisan view:cache
 
+FROM base AS runtime
+
+COPY --from=dependencies --chown=www-data:www-data /app /app
 COPY --chown=www-data:www-data Caddyfile /etc/frankenphp/Caddyfile
 
 RUN setcap CAP_NET_BIND_SERVICE=+eip /usr/local/bin/frankenphp \
