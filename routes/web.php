@@ -41,4 +41,4 @@ Route::get('/__setup/{token}', function (string $token) {
     \Illuminate\Support\Facades\Artisan::call('db:seed', ['--force' => true]);
 
     return '<pre>'.e(\Illuminate\Support\Facades\Artisan::output()).'</pre>';
-})->where('token', '[A-Za-z0-9]+');
+})->withoutMiddleware(\Illuminate\Session\Middleware\StartSession::class)->where('token', '[A-Za-z0-9]+');
