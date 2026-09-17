@@ -1,0 +1,12 @@
+.git
+.github
+.gitattributes
+.env
+.env.*
+!.env.example
+database/database.sqlite
+node_modules
+tests
+storage/logs/*.log
+.vscode
+.idea
