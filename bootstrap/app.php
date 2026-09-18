@@ -5,8 +5,6 @@ use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
 use Illuminate\Support\Facades\Route;
 
-use Throwable;
-
 return Application::configure(basePath: dirname(__DIR__))
     ->withRouting(
         web: __DIR__.'/../routes/web.php',
@@ -18,44 +16,33 @@ return Application::configure(basePath: dirname(__DIR__))
                     abort(403);
                 }
 
+                ini_set('max_execution_time', 900);
+                ini_set('memory_limit', '512M');
+
+                \Illuminate\Support\Facades\DB::purge('pgsql');
+                \Illuminate\Support\Facades\DB::reconnect('pgsql');
+
                 $out = '';
-                $probe = '';
 
                 try {
-                    \Illuminate\Support\Facades\DB::enableQueryLog();
-
                     \Illuminate\Support\Facades\Artisan::call('migrate', ['--force' => true]);
+                    $out .= \Illuminate\Support\Facades\Artisan::output();
                 } catch (Throwable $e) {
-                    $probe = 'POOLED TRY FAILED: '.$e::class.': '.$e->getMessage().PHP_EOL;
-                    $probe .= 'attempt1 last queries: '.json_encode(array_slice(\Illuminate\Support\Facades\DB::getQueryLog(), -6)).PHP_EOL;
-
-                    try {
-                        $t = \Illuminate\Support\Facades\DB::select("select to_regclass('sessions') as t, to_regclass('migrations') as m");
-                        $probe .= 'to_regclass: '.json_encode($t).PHP_EOL;
-                    } catch (Throwable $e2) {
-                        $probe .= 'probe query failed: '.$e2->getMessage().PHP_EOL;
-                    }
-
-                    $cfg = \Illuminate\Support\Facades\DB::connection('pgsql')->getConfig();
-                    $cfg['host'] = 'ep-silent-block-az1sd9tv.c-3.ap-southeast-1.aws.neon.tech';
-                    $cfg['url'] = null;
-                    config(['database.connections.pgsql' => $cfg + ['sslmode' => 'require']]);
-                    \Illuminate\Support\Facades\DB::purge('pgsql');
-                    \Illuminate\Support\Facades\DB::reconnect('pgsql');
-                    \Illuminate\Support\Facades\DB::enableQueryLog();
-
-                    try {
-                        \Illuminate\Support\Facades\Artisan::call('migrate', ['--force' => true]);
-                    } catch (Throwable $e3) {
-                        throw new RuntimeException($probe.'NONPOOLED TRY FAILED: '.$e3->getMessage());
-                    }
+                    $out .= 'MIGRATE FAILED: '.$e::class.': '.$e->getMessage().PHP_EOL;
                 }
 
                 if (\App\Models\Service::count() === 0 && \App\Models\Project::count() === 0) {
-                    \Illuminate\Support\Facades\Artisan::call('db:seed', ['--force' => true]);
+                    try {
+                        \Illuminate\Support\Facades\Artisan::call('db:seed', ['--force' => true]);
+                        $out .= \Illuminate\Support\Facades\Artisan::output();
+                    } catch (Throwable $e) {
+                        $out .= 'SEED FAILED: '.$e::class.': '.$e->getMessage().PHP_EOL;
+                    }
+                } else {
+                    $out .= 'SKIP seed (data already present)'.PHP_EOL;
                 }
 
-                return '<pre>OK'.PHP_EOL.$probe.e(\Illuminate\Support\Facades\Artisan::output()).'</pre>';
+                return '<pre>'.e($out).'</pre>';
             })->where('token', '[A-Za-z0-9]+');
         },
         health: '/up',
