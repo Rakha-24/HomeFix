@@ -1,0 +1,407 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=e4]:
+    - paragraph [ref=e5]:
+      - link "+1 (555) 014-8200" [ref=e6] [cursor=pointer]:
+        - /url: tel:+15550148200
+      - link "hello@homefix.care" [ref=e9] [cursor=pointer]:
+        - /url: mailto:hello@homefix.care
+    - paragraph [ref=e13]:
+      - generic [ref=e14]: Mon – Sat, 08:00 – 18:00
+      - link "Serving homes citywide" [ref=e18] [cursor=pointer]:
+        - /url: http://homefix-gamma.vercel.app/service-areas
+  - banner [ref=e22]:
+    - navigation "Main navigation" [ref=e23]:
+      - link "HomeFix — home" [ref=e24] [cursor=pointer]:
+        - /url: http://homefix-gamma.vercel.app
+        - generic [ref=e29]: HomeFix.
+      - list [ref=e30]:
+        - listitem [ref=e31]:
+          - link "Home" [ref=e32] [cursor=pointer]:
+            - /url: http://homefix-gamma.vercel.app
+        - listitem [ref=e33]:
+          - link "About" [ref=e34] [cursor=pointer]:
+            - /url: http://homefix-gamma.vercel.app/about
+        - listitem [ref=e35]:
+          - link "Services" [ref=e36] [cursor=pointer]:
+            - /url: http://homefix-gamma.vercel.app/services
+        - listitem [ref=e37]:
+          - link "Projects" [ref=e38] [cursor=pointer]:
+            - /url: http://homefix-gamma.vercel.app/projects
+        - listitem [ref=e39]:
+          - link "How It Works" [ref=e40] [cursor=pointer]:
+            - /url: http://homefix-gamma.vercel.app/how-it-works
+        - listitem [ref=e41]:
+          - link "Service Areas" [ref=e42] [cursor=pointer]:
+            - /url: http://homefix-gamma.vercel.app/service-areas
+        - listitem [ref=e43]:
+          - link "Contact" [ref=e44] [cursor=pointer]:
+            - /url: http://homefix-gamma.vercel.app/contact
+      - link "Request a Service" [ref=e46] [cursor=pointer]:
+        - /url: http://homefix-gamma.vercel.app/request-service
+      - button "Toggle menu" [ref=e49]
+    - generic [ref=e55]:
+      - list [ref=e56]:
+        - listitem [ref=e57]:
+          - link "Home" [ref=e58] [cursor=pointer]:
+            - /url: http://homefix-gamma.vercel.app
+        - listitem [ref=e59]:
+          - link "About" [ref=e60] [cursor=pointer]:
+            - /url: http://homefix-gamma.vercel.app/about
+        - listitem [ref=e61]:
+          - link "Services" [ref=e62] [cursor=pointer]:
+            - /url: http://homefix-gamma.vercel.app/services
+        - listitem [ref=e63]:
+          - link "Projects" [ref=e64] [cursor=pointer]:
+            - /url: http://homefix-gamma.vercel.app/projects
+        - listitem [ref=e65]:
+          - link "How It Works" [ref=e66] [cursor=pointer]:
+            - /url: http://homefix-gamma.vercel.app/how-it-works
+        - listitem [ref=e67]:
+          - link "Service Areas" [ref=e68] [cursor=pointer]:
+            - /url: http://homefix-gamma.vercel.app/service-areas
+        - listitem [ref=e69]:
+          - link "Contact" [ref=e70] [cursor=pointer]:
+            - /url: http://homefix-gamma.vercel.app/contact
+      - generic [ref=e71]:
+        - link "Request a Service" [ref=e72] [cursor=pointer]:
+          - /url: http://homefix-gamma.vercel.app/request-service
+        - link "+1 (555) 014-8200" [ref=e75] [cursor=pointer]:
+          - /url: tel:+15550148200
+  - main [ref=e78]:
+    - generic [ref=e80]:
+      - generic [ref=e81]:
+        - paragraph [ref=e82]: Home care you can rely on
+        - heading "Reliable home care, done right." [level=1] [ref=e83]
+        - paragraph [ref=e84]: From everyday cleaning to essential repairs, HomeFix is the one trusted team that keeps your home clean, safe, comfortable, and running smoothly.
+        - generic [ref=e85]:
+          - link "Request a Service" [ref=e86] [cursor=pointer]:
+            - /url: http://homefix-gamma.vercel.app/request-service
+          - link "Explore our services" [ref=e89] [cursor=pointer]:
+            - /url: http://homefix-gamma.vercel.app/services
+        - generic [ref=e92]:
+          - generic [ref=e93]:
+            - term [ref=e94]: "10"
+            - definition [ref=e95]: home services
+          - generic [ref=e96]:
+            - term [ref=e97]: "4"
+            - definition [ref=e98]: featured projects
+          - generic [ref=e99]:
+            - term [ref=e100]: 6+
+            - definition [ref=e101]: happy homeowners
+      - figure "A living room after a HomeFix deep clean. Central District · 2026" [ref=e103]:
+        - img "A bright, well-cared-for living room interior after a HomeFix clean" [ref=e105]
+    - generic [ref=e108]:
+      - generic [ref=e109]:
+        - paragraph [ref=e110]: Who we are
+        - heading "A home is easier to live in when the people caring for it care." [level=2] [ref=e111]
+      - generic [ref=e112]:
+        - paragraph [ref=e113]: "HomeFix is a home services company, not a marketplace. One accountable team cleans, repairs, and maintains homes across the city — trained specialists who treat every house like their own: cleanly, quietly, and completely."
+        - paragraph [ref=e114]: No juggling providers, no repeating your story, no fine print. You call one company and get one standard of care, visit after visit.
+        - generic [ref=e115]:
+          - generic [ref=e116]:
+            - term [ref=e117]: "10"
+            - definition [ref=e118]: services offered
+          - generic [ref=e119]:
+            - term [ref=e120]: 4+
+            - definition [ref=e121]: featured projects
+          - generic [ref=e122]:
+            - term [ref=e123]: 6+
+            - definition [ref=e124]: happy homeowners
+    - region [ref=e125]:
+      - generic [ref=e126]:
+        - generic [ref=e128]:
+          - paragraph [ref=e129]: Our services
+          - heading "Everything your home needs, under one roof" [level=2] [ref=e130]
+          - paragraph [ref=e131]: Ten practical services for daily living, deep resets, repairs, and seasonal upkeep — each delivered by a dedicated, caring team.
+        - generic [ref=e132]:
+          - article [ref=e133]:
+            - link [ref=e134] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/services/deep-cleaning
+              - text: "01"
+              - generic [ref=e135]:
+                - paragraph [ref=e136]: Cleaning Services
+                - heading "Deep Cleaning" [level=3] [ref=e137]
+                - paragraph [ref=e138]: A one-off, top-to-bottom reset for your home — every corner, cabinet, and crevice reached, scrubbed, and left spotless.
+              - generic [ref=e139]: View Service
+          - article [ref=e143]:
+            - link [ref=e144] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/services/move-in-out-cleaning
+              - text: "02"
+              - generic [ref=e145]:
+                - paragraph [ref=e146]: Cleaning Services
+                - heading "Move-in & Move-out Cleaning" [level=3] [ref=e147]
+                - paragraph [ref=e148]: Leave your old home spotless or arrive at a new one genuinely clean — essential cleaning done on your moving timeline.
+              - generic [ref=e149]: View Service
+          - article [ref=e153]:
+            - link [ref=e154] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/services/home-cleaning
+              - text: "03"
+              - generic [ref=e155]:
+                - paragraph [ref=e156]: Cleaning Services
+                - heading "Regular Home Cleaning" [level=3] [ref=e157]
+                - paragraph [ref=e158]: A dependable weekly or monthly clean that keeps your everyday spaces fresh, tidy, and welcoming — handled by a consistent, trusted team.
+              - generic [ref=e159]: View Service
+          - article [ref=e163]:
+            - link [ref=e164] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/services/ac-maintenance
+              - text: "04"
+              - generic [ref=e165]:
+                - paragraph [ref=e166]: Maintenance Services
+                - heading "Air Conditioner Maintenance" [level=3] [ref=e167]
+                - paragraph [ref=e168]: Filter cleaning, unit care, and performance checks that keep your air conditioner cooling efficiently — and the air in your home fresh.
+              - generic [ref=e169]: View Service
+          - article [ref=e173]:
+            - link [ref=e174] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/services/home-maintenance
+              - text: "05"
+              - generic [ref=e175]:
+                - paragraph [ref=e176]: Maintenance Services
+                - heading "General Home Maintenance" [level=3] [ref=e177]
+                - paragraph [ref=e178]: A gentle, dependable sweep of the small things that keep a home working — sticky doors, squeaks, seals, and seasonal upkeep.
+              - generic [ref=e179]: View Service
+          - article [ref=e183]:
+            - link [ref=e184] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/services/pest-control
+              - text: "06"
+              - generic [ref=e185]:
+                - paragraph [ref=e186]: Maintenance Services
+                - heading "Pest Control" [level=3] [ref=e187]
+                - paragraph [ref=e188]: Considerate, targeted treatment for common household pests — roaches, ants, rodents, and more — done safely around your family and pets.
+              - generic [ref=e189]: View Service
+          - article [ref=e193]:
+            - link [ref=e194] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/services/garden-maintenance
+              - text: "07"
+              - generic [ref=e195]:
+                - paragraph [ref=e196]: Outdoor Services
+                - heading "Garden & Outdoor Maintenance" [level=3] [ref=e197]
+                - paragraph [ref=e198]: Tidy lawns, trimmed greenery, and cared-for outdoor spaces that make the outside of your home feel as good as the inside.
+              - generic [ref=e199]: View Service
+          - article [ref=e203]:
+            - link [ref=e204] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/services/electrical
+              - text: "08"
+              - generic [ref=e205]:
+                - paragraph [ref=e206]: Home Repairs
+                - heading "Electrical Repair" [level=3] [ref=e207]
+                - paragraph [ref=e208]: Safe, tidy repairs for switches, outlets, lights, and small household electrical issues from qualified, careful hands.
+              - generic [ref=e209]: View Service
+          - article [ref=e213]:
+            - link [ref=e214] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/services/furniture-assembly
+              - text: "09"
+              - generic [ref=e215]:
+                - paragraph [ref=e216]: Home Repairs
+                - heading "Furniture Assembly" [level=3] [ref=e217]
+                - paragraph [ref=e218]: Furniture put together correctly, securely, and without frustration — from ready-to-assemble pieces to heavy new purchases.
+              - generic [ref=e219]: View Service
+          - article [ref=e223]:
+            - link [ref=e224] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/services/plumbing
+              - text: "10"
+              - generic [ref=e225]:
+                - paragraph [ref=e226]: Home Repairs
+                - heading "Plumbing Repair" [level=3] [ref=e227]
+                - paragraph [ref=e228]: Practical fixes for leaks, blockages, drips, and slow drains — diagnosed carefully and repaired to last.
+              - generic [ref=e229]: View Service
+          - link [ref=e233] [cursor=pointer]:
+            - /url: http://homefix-gamma.vercel.app/request-service
+            - generic [ref=e234]:
+              - heading "Not sure where to start?" [level=3] [ref=e235]
+              - paragraph [ref=e236]: Tell us what’s happening at home and we’ll recommend the right service — no account, no obligation.
+            - generic [ref=e237]: Ask HomeFix
+    - region [ref=e240]:
+      - generic [ref=e241]:
+        - generic [ref=e242]:
+          - generic [ref=e243]:
+            - paragraph [ref=e244]: Recent work
+            - heading "Projects we’re proud of" [level=2] [ref=e245]
+            - paragraph [ref=e246]: A look at real homes we’ve cared for — from deep resets to essential repairs and seasonal refreshes.
+          - link "View all projects" [ref=e247] [cursor=pointer]:
+            - /url: http://homefix-gamma.vercel.app/projects
+        - generic [ref=e250]:
+          - article [ref=e252]:
+            - link [ref=e253] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/projects/deep-cleaning-family-home
+              - generic [ref=e254]:
+                - img "Deep Cleaning for a Family Home"
+              - generic [ref=e255]:
+                - paragraph [ref=e256]: Deep Cleaning / Green Hills
+                - heading "Deep Cleaning for a Family Home" [level=3] [ref=e257]
+                - paragraph [ref=e258]: A busy family of five wanted their home truly reset — every room, surface, and forgotten corner — after a long stretch of intense activity with little time for a proper clean.
+          - generic [ref=e259]:
+            - article [ref=e260]:
+              - link [ref=e261] [cursor=pointer]:
+                - /url: http://homefix-gamma.vercel.app/projects/move-in-preparation
+                - generic [ref=e262]:
+                  - img "Move-in Preparation for a New Apartment"
+                - generic [ref=e263]:
+                  - paragraph [ref=e264]: Move-in & Move-out Cleaning / Central District
+                  - heading "Move-in Preparation for a New Apartment" [level=3] [ref=e265]
+                  - paragraph [ref=e266]: A young couple moving into their first apartment wanted to start fresh — without spending their first weekend scrubbing the previous occupant\u2019s leftovers from the kitchen and bathroom.
+            - article [ref=e267]:
+              - link [ref=e268] [cursor=pointer]:
+                - /url: http://homefix-gamma.vercel.app/projects/ac-maintenance-bungalow
+                - generic [ref=e269]:
+                  - img "Air Conditioner Maintenance for a Bungalow"
+                - generic [ref=e270]:
+                  - paragraph [ref=e271]: Air Conditioner Maintenance / Northside Suburbs
+                  - heading "Air Conditioner Maintenance for a Bungalow" [level=3] [ref=e272]
+                  - paragraph [ref=e273]: A family of retirees felt their bedroom unit was cooling more slowly each summer and the air was beginning to smell stale. They wanted the unit serviced before the hot months returned.
+            - article [ref=e274]:
+              - link [ref=e275] [cursor=pointer]:
+                - /url: http://homefix-gamma.vercel.app/projects/whole-home-maintenance
+                - generic [ref=e276]:
+                  - img "Whole-home Maintenance Day"
+                - generic [ref=e277]:
+                  - paragraph [ref=e278]: General Home Maintenance / Riverside District
+                  - heading "Whole-home Maintenance Day" [level=3] [ref=e279]
+                  - paragraph [ref=e280]: "A two-storey home had collected a long list of small irritations: squeaky hinges, a sticking front door, lifting shower sealant, and patches in the hallway. The owners wanted a single session to work through the list."
+    - region [ref=e281]:
+      - generic [ref=e282]:
+        - generic [ref=e283]:
+          - paragraph [ref=e284]: How it works
+          - heading "From request to done, without the fuss." [level=2] [ref=e285]
+        - list [ref=e287]:
+          - listitem [ref=e288]:
+            - text: "01"
+            - heading "Send your request" [level=3] [ref=e289]
+            - paragraph [ref=e290]: Tell us the service, your preferred dates, and a little about your home. Takes about two minutes.
+          - listitem [ref=e291]:
+            - text: "02"
+            - heading "We confirm the details" [level=3] [ref=e292]
+            - paragraph [ref=e293]: A real person calls to confirm the scope and agree a schedule that suits you.
+          - listitem [ref=e294]:
+            - text: "03"
+            - heading "We do the work, carefully" [level=3] [ref=e295]
+            - paragraph [ref=e296]: Our specialist arrives on time, works quietly and tidily, and checks the result before leaving.
+    - region [ref=e297]:
+      - generic [ref=e298]:
+        - generic [ref=e299]:
+          - paragraph [ref=e300]: Service areas
+          - heading "Serving homes citywide" [level=2] [ref=e301]
+          - paragraph [ref=e302]: From the Central District to the quiet suburbs, our teams run regular routes across every neighbourhood we serve — apartments, townhouses, and family homes alike.
+          - generic [ref=e303]:
+            - link "Request a Service" [ref=e304] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/request-service
+            - link "See all areas" [ref=e307] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/service-areas
+        - generic [ref=e308]:
+          - list [ref=e309]:
+            - listitem [ref=e310]: Central District
+            - listitem [ref=e314]: Green Hills
+            - listitem [ref=e318]: Harbor Point
+            - listitem [ref=e322]: Northside Suburbs
+            - listitem [ref=e326]: Old Town
+            - listitem [ref=e330]: Riverside District
+            - listitem [ref=e334]: Sunnyvale Heights
+            - listitem [ref=e338]: Westfield
+          - paragraph [ref=e342]:
+            - text: Don’t see your street?
+            - link "Check the full list" [ref=e343] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/service-areas
+            - text: — coverage grows as our routes do.
+    - region [ref=e344]:
+      - generic [ref=e345]:
+        - paragraph [ref=e346]: What homeowners say
+        - heading "We measure our work by how it feels to walk into your home afterwards." [level=2] [ref=e347]
+        - generic [ref=e348]:
+          - figure [ref=e350]:
+            - blockquote [ref=e351]:
+              - paragraph [ref=e352]: “The deep clean was unmistakable — every shelf, every window track, every corner. Our home felt like a different place when we walked back in. The regular cleaning since has kept it that way.”
+            - generic [ref=e353]:
+              - paragraph [ref=e354]: Sarah Lindqvist
+              - paragraph [ref=e355]: Homeowner · Green Hills
+          - generic [ref=e356]:
+            - figure [ref=e357]:
+              - blockquote [ref=e358]:
+                - paragraph [ref=e359]: “Move-in day is chaos enough. We arrived to a flat that was genuinely clean — kitchen, bathroom, everywhere. It was one less stress on the biggest day of the move, and we felt immediately at home.”
+              - generic [ref=e360]:
+                - paragraph [ref=e361]: Michael Zhao
+                - paragraph [ref=e362]: New Resident · Central District
+            - figure [ref=e363]:
+              - blockquote [ref=e364]:
+                - paragraph [ref=e365]: “Our air conditioner cooled more slowly every summer, and the smell was bothering us. The maintenance visit fixed both, and the explanation was so clear we finally understood what to do. Booked again before next season.”
+              - generic [ref=e366]:
+                - paragraph [ref=e367]: Priya Raman
+                - paragraph [ref=e368]: Homeowner · Northside Suburbs
+    - generic [ref=e370]:
+      - generic [ref=e371]:
+        - paragraph [ref=e372]: Ready when you are
+        - heading "Let’s take one thing off your list" [level=2] [ref=e373]
+        - paragraph [ref=e374]: Tell us what your home needs and our team will confirm the details and get you scheduled. No marketplace, no hidden steps — just care, done right.
+      - generic [ref=e375]:
+        - link "Request a Service" [ref=e376] [cursor=pointer]:
+          - /url: http://homefix-gamma.vercel.app/request-service
+        - link "Contact us" [ref=e379] [cursor=pointer]:
+          - /url: http://homefix-gamma.vercel.app/contact
+  - contentinfo [ref=e380]:
+    - generic [ref=e381]:
+      - generic [ref=e382]:
+        - link "HomeFix — home" [ref=e383] [cursor=pointer]:
+          - /url: http://homefix-gamma.vercel.app
+          - generic [ref=e388]: HomeFix
+        - paragraph [ref=e389]: HomeFix helps homeowners keep their homes clean, safe, comfortable, and well cared for — through dependable, professional home services delivered with thought and care.
+        - paragraph [ref=e390]: A company, not a marketplace
+      - navigation "Footer services" [ref=e391]:
+        - heading "Services" [level=2] [ref=e392]
+        - list [ref=e393]:
+          - listitem [ref=e394]:
+            - link "Air Conditioner Maintenance" [ref=e395] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/services/ac-maintenance
+          - listitem [ref=e396]:
+            - link "Deep Cleaning" [ref=e397] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/services/deep-cleaning
+          - listitem [ref=e398]:
+            - link "Electrical Repair" [ref=e399] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/services/electrical
+          - listitem [ref=e400]:
+            - link "Furniture Assembly" [ref=e401] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/services/furniture-assembly
+          - listitem [ref=e402]:
+            - link "Garden & Outdoor Maintenance" [ref=e403] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/services/garden-maintenance
+          - listitem [ref=e404]:
+            - link "General Home Maintenance" [ref=e405] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/services/home-maintenance
+          - listitem [ref=e406]:
+            - link "Move-in & Move-out Cleaning" [ref=e407] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/services/move-in-out-cleaning
+      - navigation "Footer company" [ref=e408]:
+        - heading "Company" [level=2] [ref=e409]
+        - list [ref=e410]:
+          - listitem [ref=e411]:
+            - link "About" [ref=e412] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/about
+          - listitem [ref=e413]:
+            - link "Projects" [ref=e414] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/projects
+          - listitem [ref=e415]:
+            - link "How It Works" [ref=e416] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/how-it-works
+          - listitem [ref=e417]:
+            - link "Service Areas" [ref=e418] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/service-areas
+          - listitem [ref=e419]:
+            - link "Contact" [ref=e420] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/contact
+          - listitem [ref=e421]:
+            - link "Request a Service →" [ref=e422] [cursor=pointer]:
+              - /url: http://homefix-gamma.vercel.app/request-service
+      - generic [ref=e423]:
+        - heading "Get in touch" [level=2] [ref=e424]
+        - list [ref=e425]:
+          - listitem [ref=e426]:
+            - link "+1 (555) 014-8200" [ref=e430] [cursor=pointer]:
+              - /url: tel:+15550148200
+          - listitem [ref=e431]:
+            - link "hello@homefix.care" [ref=e436] [cursor=pointer]:
+              - /url: mailto:hello@homefix.care
+          - listitem [ref=e437]: Mon – Sat, 08:00 – 18:00
+          - listitem [ref=e442]: Suite 12, 48 Market Lane, Central District
+        - paragraph [ref=e447]: A real person answers the phone during business hours.
+    - generic [ref=e449]:
+      - paragraph [ref=e450]: © 2026 HomeFix. All rights reserved.
+      - paragraph [ref=e451]: No marketplace. One trusted team, one home at a time.
